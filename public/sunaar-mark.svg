@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sunaar Bullion">
+  <defs>
+    <radialGradient id="b" cx="34%" cy="27%" r="75%">
+      <stop offset="0" stop-color="#9f3851"/>
+      <stop offset=".56" stop-color="#781d32"/>
+      <stop offset="1" stop-color="#591425"/>
+    </radialGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f3d992"/>
+      <stop offset="1" stop-color="#b8872f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="#f8f4ea"/>
+  <circle cx="256" cy="256" r="178" fill="url(#b)" stroke="url(#g)" stroke-width="12"/>
+  <circle cx="256" cy="256" r="153" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="6"/>
+  <text x="256" y="331" fill="#f5d995" font-family="Georgia,serif" font-size="220" text-anchor="middle">S</text>
+</svg>
