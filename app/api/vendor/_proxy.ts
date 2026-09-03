@@ -1,4 +1,4 @@
-const COLLECTOR_ORIGIN = "https://lovepreet11912259.app.n8n.cloud";
+const COLLECTOR_ORIGIN = "https://n8n-a1nf.srv1541408.hstgr.cloud";
 const AUTH_WINDOW_MS = 15 * 60_000;
 const AUTH_LIMIT = 12;
 
